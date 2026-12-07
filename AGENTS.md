@@ -7,3 +7,4 @@
 - Resolve header kiosk visibility from router URL state during SSR; when the flag is absent, wait for session resolution to avoid flashing navigation on remembered kiosk visits.
 - Store per-card notice/info schedules in the existing tags.schedule JSON object; interpret wall-clock dates with Europe/Stockholm and refresh visibility at boundaries to avoid schema changes and stale kiosk displays.
 - Route camera captures through the existing image processing/upload handler; use the native environment capture input to preserve upload limits and storage compatibility.
+- Resolve the header logo destination locally from the display language, independently of remote navigation settings, to keep the link immediately available and avoid an unnecessary request.

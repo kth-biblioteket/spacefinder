@@ -15,3 +15,4 @@
 - [x] Add independent Stockholm-time schedules for yellow notices and neutral information without schema changes.
 - [x] Add camera capture to the existing image upload flow.
 - [x] Verify schedule rules, saving, public display, and camera uploads.
+- [x] Simplify the regular header to logo and language switcher, with language-specific library links; verify desktop, mobile and unchanged kiosk display.
